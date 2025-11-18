@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Umucyo Restaurant - Experience Fine Dining Like Never Before</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">Umucyo</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reservation">Reservation</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="login.html" class="login-link">Login</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Umucyo Restaurant</h1>
+      <p class="tagline">Experience fine dining like never before</p>
+      <a href="#reservation" class="btn btn-large">Reserve a Table</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Umucyo</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>Founded in 2018, Umucyo brings the warmth of Rwandan hospitality together with contemporary fine dining. Our name means "Light" in Kinyarwanda — we believe every meal should illuminate your day.</p>
+          <p>We source local, fresh ingredients and blend traditional flavors with modern techniques to create unforgettable experiences.</p>
+          <p><strong>Mission:</strong> To serve excellence on every plate while creating memories that last.</p>
+        </div>
+        <img src="https://picsum.photos/600/500?random=21" alt="Umucyo Restaurant Interior" class="about-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <h2 class="section-title">Our Menu</h2>
+
+      <div class="menu-category">
+        <h3>Appetizers</h3>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=1" alt="Soup">
+            <h4>Soup of the Day</h4>
+            <p>Fresh seasonal vegetables, herbs, light broth</p>
+            <span class="price">$8</span>
+          </div>
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=2" alt="Bruschetta">
+            <h4>Bruschetta Trio</h4>
+            <p>Tomato & basil, mushroom, avocado & prawn</p>
+            <span class="price">$12</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h3>Main Courses</h3>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=3" alt="Salmon">
+            <h4>Grilled Salmon</h4>
+            <p>Lemon butter sauce, roasted vegetables, quinoa</p>
+            <span class="price">$28</span>
+          </div>
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=4" alt="Steak">
+            <h4>Ribeye Steak</h4>
+            <p>300g grass-fed beef, pepper sauce, mashed potatoes</p>
+            <span class="price">$35</span>
+          </div>
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=5" alt="Pasta">
+            <h4>Truffle Mushroom Risotto</h4>
+            <p>Creamy arborio rice, wild mushrooms, parmesan</p>
+            <span class="price">$24</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h3>Desserts</h3>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=6" alt="Lava Cake">
+            <h4>Chocolate Lava Cake</h4>
+            <p>Warm chocolate fondant, vanilla ice cream</p>
+            <span class="price">$10</span>
+          </div>
+          <div class="menu-item">
+            <img src="https://picsum.photos/400/300?random=7" alt="Tiramisu">
+            <h4>Umucyo Tiramisu</h4>
+            <p>Classic Italian with Rwandan coffee twist</p>
+            <span class="price">$9</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reservation" class="section reservation">
+    <div class="container">
+      <h2 class="section-title">Make a Reservation</h2>
+      <form id="reservation-form" class="reservation-form">
+        <div class="input-grid">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email" required>
+          <input type="tel" placeholder="Phone Number" required>
+          <input type="date" required>
+          <input type="time" required>
+          <input type="number" min="1" placeholder="Number of Guests" required>
+        </div>
+        <textarea placeholder="Special Requests (optional)" rows="4"></textarea>
+        <button type="submit" class="btn">Book Table</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title">Visit Us</h2>
+        <p><i class="fas fa-map-marker-alt"></i> KG 7 Ave, Kacyiru, Kigali, Rwanda</p>
+        <p><i class="fas fa-phone"></i> +250 788 123 456</p>
+        <p><i class="fas fa-envelope"></i> info@umucyorestaurant.rw</p>
+        <p><i class="fas fa-clock"></i> Mon–Sun: 11:00 AM – 11:00 PM</p>
+      </div>
+
+      <div class="contact-form">
+        <h3>Send us a message</h3>
+        <form id="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Message" rows="5" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+
+        <div class="newsletter">
+          <h4>Subscribe to our newsletter</h4>
+          <form id="newsletter-form">
+            <input type="email" placeholder="Your email" required>
+            <button type="submit"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <p>&copy; 2025 Umucyo Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
